@@ -24,3 +24,9 @@ npm test
 - Do not commit run output (`*.jsonl`, `*.csv`) or personal configs.
 
 By contributing you agree that your contribution is licensed under the MIT License of this repository.
+
+## Releasing
+
+1. Move the `[Unreleased]` entries in [CHANGELOG.md](CHANGELOG.md) into a new `## [X.Y.Z] - YYYY-MM-DD` section, and bump `version` in `package.json` to match.
+2. Tag the release commit `vX.Y.Z` and push the tag (`git tag vX.Y.Z && git push origin vX.Y.Z`).
+3. The release workflow publishes a GitHub Release with that changelog section as its notes. It fails if the section is missing.
