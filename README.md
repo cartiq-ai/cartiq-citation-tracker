@@ -1,5 +1,8 @@
 # citation-tracker
 
+[![CI](https://github.com/cartiq-ai/cartiq-citation-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/cartiq-ai/cartiq-citation-tracker/actions/workflows/ci.yml)
+[![License](https://img.shields.io/github/license/cartiq-ai/cartiq-citation-tracker)](LICENSE)
+
 Which domains do AI answer engines cite when people ask about your topic? `citation-tracker` asks Google AI Overviews, Bing, Perplexity, ChatGPT, Claude and Gemini a list of queries **in a Chrome you launch and control yourself**, records every source each answer cites, and tells you how often your domains (or anyone's) show up.
 
 - Your queries and target domains live in a JSON config file.
